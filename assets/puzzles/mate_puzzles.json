@@ -1,0 +1,62 @@
+[
+  {
+    "fen": "1n1qk2r/1ppb2p1/3Bpp1p/3p4/P6N/4P1P1/2PPBK1P/RNQ2R2 w - - 2 17",
+    "moves": [
+      "Bh5+",
+      "g6",
+      "Bxg6#"
+    ],
+    "themes": [
+      "mateIn2"
+    ],
+    "elo": 800
+  },
+  {
+    "fen": "N1b3nr/pp1k1ppp/2n1p3/6N1/1ppP1b2/6P1/P3PPBP/2qQK2R b K - 1 13",
+    "moves": [
+      "Bd2+",
+      "Kf1",
+      "Qxd1#"
+    ],
+    "themes": [
+      "mateIn2"
+    ],
+    "elo": 800
+  },
+  {
+    "fen": "rnb1k2r/ppp2ppp/4p3/3p4/3P2nP/6q1/PPPN2PR/R2QK3 w Qkq - 0 12",
+    "moves": [
+      "Ke2",
+      "Qe3+",
+      "Kf1"
+    ],
+    "themes": [
+      "mateIn2"
+    ],
+    "elo": 2200
+  },
+  {
+    "fen": "rn1qkbnr/p1p2ppp/1p1p4/4N3/2BPP3/2N5/PPP2PPP/R1Bb1RK1 w kq - 0 8",
+    "moves": [
+      "Bxf7+",
+      "Ke7",
+      "Nd5#"
+    ],
+    "themes": [
+      "mateIn2"
+    ],
+    "elo": 800
+  },
+  {
+    "fen": "r1bqkbnr/pp1np1p1/7p/1B1P1p2/3p4/2P5/PP3PPP/RNBQ1KNR w kq - 0 7",
+    "moves": [
+      "Qh5+",
+      "g6",
+      "Qxg6#"
+    ],
+    "themes": [
+      "mateIn2"
+    ],
+    "elo": 800
+  }
+]
